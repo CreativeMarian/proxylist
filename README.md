@@ -1,6 +1,8 @@
 # proxylist
 
-按国家/地区分组的代理池，自动生成。共 1221 条，覆盖 95 个国家/地区。
+按国家/地区分组的代理池，自动生成。共 3873 条，覆盖 81 个国家/地区。
+
+来源：iplocate/free-proxy-list、gproxynet/free-proxy-list、ProxyScrape 官方 API（仅保留 uptime >= 40%）。
 
 ## 文件说明
 
